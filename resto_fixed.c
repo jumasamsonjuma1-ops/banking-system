@@ -36,7 +36,7 @@ void generateBillHeader(char name[50], char date[12])
 {
     printf("\n\n");
     printf("\t   ADV RESTAURANT");
-    printf("\n\t   --------------------");
+    printf("\n\t   --------------");
     printf("\nDate: %s", date);
     printf("\nInvoice To: %s", name);
     printf("\n------------------------------\t\t");
