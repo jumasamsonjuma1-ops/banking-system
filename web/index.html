@@ -1,33 +1,21 @@
-<h1>Restaurant Invoices</h1>
-<input id = "search" placeholder="Search customer name">
-<ul id = "list"></ul>
-<script>
-    let invoice = [];
-    const search = document.getElementById('search');
-    const list = document.getElementById('list');
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Invoices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Restaurant Invoices</h1>
+    <input id="search" placeholder="Search customer name">
+    <ul id="list"></ul>
 
 
 
-    function show(){
-        list.textContent = '';
-        const word = search.value.toLowerCase();
-        invoices
-        .filter(i => i.customer.toLowerCase().includes(word))
-        .forEach(i =>{
-            const li = document.createElement('li');
-            li.textContent = 
-            `#${i.id} ${i.customer} (${i.date}): KSh ${i.total.toFixed(2)}`;
-            list.appendChild(li);
+    <script src="script.js"></script>
+    </body>
+    </html>
 
-        });
-        if(!list.children.length) list.textContent = 'No invoices found.';
-
-    }
-
-    search.addEventListener('input', show);
-    fetch('/api/invoices')
-    .then(r => r.json())
-    .then(data => {invoices = data; show();});
-    </script>
 
     
