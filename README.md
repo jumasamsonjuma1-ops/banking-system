@@ -17,8 +17,8 @@ A simple consol-based restaurant billing program written in C. It lets you gener
 ## How to run it
 
 ```bash
-gcc resto_fixed.c -o resto
-.\resto
+gcc resto_fixed.c -o resto_fixed
+.\resto_fixed
 
 ````
 
