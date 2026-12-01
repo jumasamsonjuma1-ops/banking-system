@@ -22,7 +22,7 @@ gcc resto_fixed.c -o resto_fixed
 
 ````
 
-But on windows PowerShell, run it using:.\resto.exe
+But on windows PowerShell, run it using:.\resto_fixed.exe
 
 ## HOW TO USE IT
 
